@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Tricky Mod",
+    "description": "The full Tricky mod with 4 songs.",
+    "download_url": "https://example.com/tricky.zip",
+    "version": "1.0"
+  },
+  {
+    "name": "Agoti Mod",
+    "description": "Vs Agoti full week.",
+    "download_url": "https://example.com/agoti.zip",
+    "version": "1.2"
+  }
+]
